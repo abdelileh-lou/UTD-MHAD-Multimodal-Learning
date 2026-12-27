@@ -1,5 +1,12 @@
 # Multimodal Human Activity Recognition Using Deep Fusion Learning
 
+![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white)
+![Framework](https://img.shields.io/badge/Framework-PyTorch-ee4c2c?logo=pytorch&logoColor=white)
+![Domain](https://img.shields.io/badge/Domain-Multimodal%20Deep%20Learning-brightgreen)
+![Dataset](https://img.shields.io/badge/Dataset-UTD--MHAD-orange)
+![Fusion](https://img.shields.io/badge/Fusion-Feature%20%7C%20Middle%20%7C%20Late-blueviolet)
+![Accuracy](https://img.shields.io/badge/Best%20Accuracy-94.4%25-success)
+
 **Learning to Recognize Human Actions from Skeleton and Inertial Data, and Finding the Most Effective Fusion Strategy**
 
 ---
